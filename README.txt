@@ -1,4 +1,4 @@
-HIVE LEDGER v0.5
+HIVE LEDGER v0.6
 
 QUICK START
 Open index.html in a desktop browser, or host the files together on a static HTTPS website. The app starts with an empty eight-frame hive. Choose “Try a separate demo hive” to explore example results without altering your real records. Use the hive selector to switch back.
@@ -22,3 +22,5 @@ Version 0.4: Browser-based tests with simulated storage passed for symbol markin
 Weather API documentation: https://open-meteo.com/en/docs
 
 Version 0.5: compact frame IDs and larger optional frame buttons. Select a slot to install/remove a frame feeder; displaced frames go to storage. Use Manage box to add/remove a top feeder. Feed volumes are management events, not food-model inputs. Existing backups and browser storage remain compatible. Back up before updating.
+
+Version 0.6: drag and drop frames or tap to select; rename individual frames, renumber boxes and resize boxes. Frame labels are distinct from permanent internal IDs. Export backup before updating.
