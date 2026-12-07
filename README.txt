@@ -1,26 +1,22 @@
-HIVE LEDGER v0.6
+HIVE LEDGER v0.7
+
+UPDATE
+Export a JSON backup from Settings first. Replace the six files in your existing GitHub Pages repository, commit and push. Keep the same hosting URL to retain local data. The storage key and existing schema version remain unchanged; health and treatment arrays and inspection cursor are additive. Do not commit personal JSON or CSV exports to a public repository.
 
 QUICK START
-Open index.html in a desktop browser, or host the files together on a static HTTPS website. The app starts with an empty eight-frame hive. Choose “Try a separate demo hive” to explore example results without altering your real records. Use the hive selector to switch back.
+Open the hosted app in Safari; optionally Add to Home Screen. The app starts with an empty eight-frame hive. Use the separate demo hive to explore the forecast. The bottom navigation has Overview, Inspect, Hive, More. More includes Health, Weather, History and Settings.
 
-ON IPHONE
-Host all the files (index.html, manifest.json, sw.js and both PNG icons) in the same directory on an HTTPS static host, e.g. GitHub Pages. Open the hosted URL in Safari, tap Share, then Add to Home Screen. A file preview inside a messaging app may not support JavaScript, local storage or installation. The app can also be run without installation. Offline caching is intended after the first online load; this has not been verified on iOS.
+INSPECTION
+The focused interface displays one frame face at a time. Select a comb symbol and tap eighths; select Erase to clear a mark. Adult coverage is separate; tap the amount, or choose No bees / Unknown. No other contents seen explicitly records absent categories as zero, with unallocated area distinct from empty drawn comb. Record queen sightings and optional individual queen/drone brood counts (blank = unknown, 0 = none). Queen counts exclude empty cups. Next side advances through the top box first, then lower boxes. The draft and cursor are saved automatically; Exit preserves the draft. Review allows date, notes, totals and saving. Inspection options includes the numerical sheet, moving frames, health and discard. Complete adult, open and capped brood observations are required for colony-wide forecasting.
 
-RECORDING
-1. Frames: create boxes, exchange frames, move them to storage, or record management events. IDs are unique within each hive. Use a consistent orientation for sides A/B.
-2. Inspection: default Tap sheet shows eight comb marks per face. Select a symbol and tap marks. Adult bees use their own eight marks: tap the required coverage or No bees. No other contents seen explicitly records zero for absent categories; unallocated is not empty drawn comb. Leave unknown areas unknown if obscured. Queen sightings and exact queen/drone brood cell counts are optional, with counters and manual numeric entry. Queen cell counts exclude empty cups. Drone brood is recorded only as individual cells. Counts do not alter forecasts, and drone area is not deducted from estimated worker comb capacity. Earlier capped drone area records remain in JSON and CSV as legacy values, not converted to counts. Numbers and By frame remain available for coverage entry. Backups from earlier versions are compatible; export before upgrading.
-3. Overview: forecasts start from the latest saved inspection and use its configuration. Changes afterwards are recorded but do not revise the forecast until the next inspection.
-4. Weather: use approximate Christchurch coordinates or supply your own, then refresh when desired. Recent model data and 14-day forecast from Open-Meteo; no weather needed for baseline forecasts. Weather affects assumed egg laying, not development duration.
-5. Settings: JSON backup includes all hives, management events, drafts, inspections and cached weather. CSV exports raw frame-side inspection records. Browser data is not synced. Export backups regularly.
+HIVE
+Drag frames to other slots or into storage, or select and tap destination. Rename, resize and feeder options are retained. Frame IDs and historical data remain stable. Larger frame buttons are under Settings > Display.
 
-MODEL
-250 seeded simulations; default relative visual errors from the proposed working assumptions, plus rounding and cell/bee density uncertainty. Initial brood ages uniform by stage; worker development 9 open + 12 capped days; adult survival Weibull shape 2, seasonal lifespan assumptions and inferred laying rate. Forecasts are conditional scenario intervals, not validated confidence intervals. Same-sized full-depth frames are assumed within each hive; shallower supers, drones, forage supply, food consumption, drawing new comb, disease and swarming are not explicitly simulated. No calibration required. Settings explain assumptions.
+HEALTH
+Record a frame-side observation via + Health, or a general observation via More > Colony health. Health entries are saved immediately and retained even if the inspection draft is discarded. Record varroa monitoring separately, with sample size and count for alcohol wash/sugar shake, or monitoring days and count for sticky boards. Rates are method-specific; no automatic threshold or diagnosis. Treatment records include product, date, quantity, placement, follow-up/removal date and completion. Enter dates from current NZ product instructions; no dose/duration recommendation. Mark completed only when all applicable strips have been removed. Active treatments and due/overdue status appear in Overview. Reminders appear only while app is open, not push notifications. Suspected AFB links to NZ Bee Health & Biosecurity guidance; no automatic reporting. Previous generic treatment events remain in History; they are not assumed active or converted automatically. Export structured health/treatment CSV from Health, or complete JSON from Settings. Health entries are not yet model inputs.
+
+MODEL & DATA
+Existing 250-simulation worker model and uncertainty assumptions retained. Latest complete inspection is forecast basis; configuration changes need a new inspection. Open-Meteo is optional; refresh weather manually. Local-only data, no sync; export regular JSON backups. See Settings for model assumptions. No disease, treatment efficacy, drone emergence, food balance or comb drawing model. Forecasts are illustrative scenarios rather than validated confidence intervals.
 
 TEST STATUS
-Version 0.4: Browser-based tests with simulated storage passed for symbol marking, cell counts, queen sightings, saved draft restoration, legacy area and demonstration forecast. Live weather endpoint, actual browser storage persistence, offline service worker and iPhone installation not end-to-end tested in this environment. Not a hosted service. No real inspection records have been preloaded.
-
-Weather API documentation: https://open-meteo.com/en/docs
-
-Version 0.5: compact frame IDs and larger optional frame buttons. Select a slot to install/remove a frame feeder; displaced frames go to storage. Use Manage box to add/remove a top feeder. Feed volumes are management events, not food-model inputs. Existing backups and browser storage remain compatible. Back up before updating.
-
-Version 0.6: drag and drop frames or tap to select; rename individual frames, renumber boxes and resize boxes. Frame labels are distinct from permanent internal IDs. Export backup before updating.
+Mobile Chromium 393 x 852 viewport: focused entry, draft cursor and restoration, frame-side health record, varroa rate, treatment date and completion, inspection history linkage, demo forecast, and single storage tray tested using simulated storage. Browser navigation in this environment was blocked, so live service worker, actual persistence, deployment, touch/physical iPhone and weather endpoint remain unverified.
