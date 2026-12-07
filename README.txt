@@ -1,4 +1,4 @@
-HIVE LEDGER v0.7
+HIVE LEDGER v0.8
 
 UPDATE
 Export a JSON backup from Settings first. Replace the six files in your existing GitHub Pages repository, commit and push. Keep the same hosting URL to retain local data. The storage key and existing schema version remain unchanged; health and treatment arrays and inspection cursor are additive. Do not commit personal JSON or CSV exports to a public repository.
@@ -20,3 +20,8 @@ Existing 250-simulation worker model and uncertainty assumptions retained. Lates
 
 TEST STATUS
 Mobile Chromium 393 x 852 viewport: focused entry, draft cursor and restoration, frame-side health record, varroa rate, treatment date and completion, inspection history linkage, demo forecast, and single storage tray tested using simulated storage. Browser navigation in this environment was blocked, so live service worker, actual persistence, deployment, touch/physical iPhone and weather endpoint remain unverified.
+
+
+v0.8: History > Past inspection reconstructs a separate opening/closing configuration. Live inspections lock the opening arrangement until saved; then confirm the closing arrangement. Shared unused stock is separate from hive-reserved storage. Existing unverified stored frames remain reserved until explicitly confirmed never used. Forecast still uses opening observations and opening capacity; closing capacity not yet modelled.
+
+Historical-only frames are archived until explicitly confirmed to be physically in storage.
