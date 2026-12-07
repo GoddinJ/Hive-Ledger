@@ -1,4 +1,4 @@
-HIVE LEDGER v0.4
+HIVE LEDGER v0.5
 
 QUICK START
 Open index.html in a desktop browser, or host the files together on a static HTTPS website. The app starts with an empty eight-frame hive. Choose “Try a separate demo hive” to explore example results without altering your real records. Use the hive selector to switch back.
@@ -20,3 +20,5 @@ TEST STATUS
 Version 0.4: Browser-based tests with simulated storage passed for symbol marking, cell counts, queen sightings, saved draft restoration, legacy area and demonstration forecast. Live weather endpoint, actual browser storage persistence, offline service worker and iPhone installation not end-to-end tested in this environment. Not a hosted service. No real inspection records have been preloaded.
 
 Weather API documentation: https://open-meteo.com/en/docs
+
+Version 0.5: compact frame IDs and larger optional frame buttons. Select a slot to install/remove a frame feeder; displaced frames go to storage. Use Manage box to add/remove a top feeder. Feed volumes are management events, not food-model inputs. Existing backups and browser storage remain compatible. Back up before updating.
